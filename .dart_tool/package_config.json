@@ -293,7 +293,7 @@
       "name": "geolocator_platform_interface",
       "rootUri": "../",
       "packageUri": "lib/",
-      "languageVersion": "3.11"
+      "languageVersion": "3.12"
     }
   ],
   "generator": "pub",
